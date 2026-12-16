@@ -1,0 +1,22 @@
+.nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    background-color: #48293D;
+    padding: 20px 0;
+}
+
+.nav-link {
+    font-family: "Segoe UI", sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    text-decoration: none;
+    color: #c3ac8e;
+    padding: 5px 10px;
+    transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #ffe3bf;
+}
+

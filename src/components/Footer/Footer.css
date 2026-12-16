@@ -1,0 +1,26 @@
+.footer-info {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    background-color: #48293D;
+    color: #c3ac8e;
+    font-size: 15px;
+    font-weight: 500;
+    padding: 20px 0;
+}
+
+.footer-info li, .footer-link {
+    transition: all 0.3s ease;
+}
+
+.footer-info li:hover, .footer-link:hover {
+    color: #ffe3bf;
+}
+
+.footer-link {
+    text-decoration: none;
+    color: #c3ac8e;
+}
+
