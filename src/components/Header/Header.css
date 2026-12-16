@@ -20,3 +20,8 @@
     color: #ffe3bf;
 }
 
+@media (min-width: 768px) {
+    .nav {
+        gap: 40px;
+    }
+}
